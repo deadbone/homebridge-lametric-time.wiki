@@ -1,6 +1,6 @@
-# lametric-time-messenger
+# homebridge-lametric-time-messenger
 
-Bienvenue dans le wiki de `lametric-time-messenger`.
+Bienvenue dans le wiki de `homebridge-lametric-time-messenger`.
 
 Ce plugin Homebridge permet d’envoyer des notifications locales vers une ou plusieurs LaMetric TIME V2 / 2022+.
 

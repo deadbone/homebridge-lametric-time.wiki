@@ -1,6 +1,6 @@
 # Options de configuration Homebridge UI
 
-Cette page décrit chaque option visible dans le formulaire de configuration Homebridge UI du plugin `lametric-time-messenger`.
+Cette page décrit chaque option visible dans le formulaire de configuration Homebridge UI du plugin `homebridge-lametric-time-messenger`.
 
 Le plugin cible uniquement les LaMetric TIME V2 / 2022+. Les LaMetric TIME première génération ne sont pas prises en charge.
 
