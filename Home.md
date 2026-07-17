@@ -21,6 +21,12 @@ This Homebridge plugin sends local notifications to one or more LaMetric TIME V2
 
 The plugin creates virtual HomeKit switches. An Apple Home automation can turn on a switch, which sends a local notification to the configured LaMetric device or devices.
 
+### Scoped plugin readiness
+
+The current npm package is `homebridge-lametric-time-messenger`.
+
+If the Homebridge team later accepts the plugin into the scoped plugin program, the scoped package would be `@homebridge-plugins/homebridge-lametric-time-messenger`. The plugin keeps a stable HomeKit accessory UUID namespace so this future migration can preserve existing HomeKit accessories when the Homebridge scoped-plugin migration process is followed.
+
 ## Français
 
 Bienvenue dans le wiki de `homebridge-lametric-time-messenger`.
@@ -41,3 +47,9 @@ Ce plugin Homebridge permet d’envoyer des notifications locales vers une ou pl
 ### Principe
 
 Le plugin crée des switches HomeKit virtuels. Une automatisation Apple Maison peut activer un switch, ce qui envoie une notification locale à la ou aux LaMetric configurées.
+
+### Préparation aux plugins scopés
+
+Le paquet npm actuel est `homebridge-lametric-time-messenger`.
+
+Si l’équipe Homebridge accepte plus tard le plugin dans le programme des plugins scopés, le paquet scopé serait `@homebridge-plugins/homebridge-lametric-time-messenger`. Le plugin conserve un namespace UUID HomeKit stable afin que cette future migration puisse préserver les accessoires HomeKit existants lorsque la procédure de migration scoped de Homebridge est respectée.
