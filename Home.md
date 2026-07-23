@@ -27,6 +27,10 @@ The current npm package is `homebridge-lametric-time-messenger`.
 
 If the Homebridge team later accepts the plugin into the scoped plugin program, the scoped package would be `@homebridge-plugins/homebridge-lametric-time-messenger`. The plugin keeps a stable HomeKit accessory UUID namespace so this future migration can preserve existing HomeKit accessories when the Homebridge scoped-plugin migration process is followed.
 
+### Support
+
+If this plugin is useful to you, you can support its maintenance through [GitHub Sponsors](https://github.com/sponsors/deadbone) or [Ko-fi](https://ko-fi.com/deadbone111019).
+
 ## Français
 
 Bienvenue dans le wiki de `homebridge-lametric-time-messenger`.
@@ -53,3 +57,7 @@ Le plugin crée des switches HomeKit virtuels. Une automatisation Apple Maison p
 Le paquet npm actuel est `homebridge-lametric-time-messenger`.
 
 Si l’équipe Homebridge accepte plus tard le plugin dans le programme des plugins scopés, le paquet scopé serait `@homebridge-plugins/homebridge-lametric-time-messenger`. Le plugin conserve un namespace UUID HomeKit stable afin que cette future migration puisse préserver les accessoires HomeKit existants lorsque la procédure de migration scoped de Homebridge est respectée.
+
+### Soutenir
+
+Si ce plugin vous est utile, vous pouvez soutenir sa maintenance via [GitHub Sponsors](https://github.com/sponsors/deadbone) ou [Ko-fi](https://ko-fi.com/deadbone111019).
