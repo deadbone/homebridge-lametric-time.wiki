@@ -14,8 +14,7 @@ This Homebridge plugin sends local notifications to one or more LaMetric TIME V2
 
 - LaMetric TIME V2 / 2022+ only.
 - First-generation LaMetric TIME devices are not supported.
-- Homebridge `^1.6.0 || ^2.0.0`.
-- Node.js `^22.12.0 || ^24.0.0 || ^26.0.0`. Node.js 26 requires Homebridge 2.5.0 or later.
+- Check `engines` in [`package.json`](https://github.com/deadbone/homebridge-lametric-time/blob/main/package.json) for supported Homebridge and Node.js releases. Use a Node.js release supported by your Homebridge installation.
 
 ### Scope
 
@@ -45,8 +44,7 @@ Ce plugin Homebridge permet d’envoyer des notifications locales vers une ou pl
 
 - LaMetric TIME V2 / 2022+ uniquement.
 - LaMetric TIME première génération non prise en charge.
-- Homebridge `^1.6.0 || ^2.0.0`.
-- Node.js `^22.12.0 || ^24.0.0 || ^26.0.0`. Node.js 26 nécessite Homebridge 2.5.0 ou une version ultérieure.
+- Consultez `engines` dans [`package.json`](https://github.com/deadbone/homebridge-lametric-time/blob/main/package.json) pour connaître les versions de Homebridge et de Node.js prises en charge. Choisissez une version de Node.js compatible avec votre installation Homebridge.
 
 ### Perimetre
 
